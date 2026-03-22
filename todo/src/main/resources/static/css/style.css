@@ -1,0 +1,145 @@
+/* 画面全体の基本設定 */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", sans-serif;
+    color: #222;
+}
+
+/* 画面全体を中央寄せする */
+.page {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 60px;
+    box-sizing: border-box;
+}
+
+/* ボックス */
+.board {
+    width: 1200px;
+    min-height: 500px;
+    background-color: #ffffff;
+    border: 1px solid #999;
+    padding: 40px 50px;
+    box-sizing: border-box;
+	margin: 0 40px;
+}
+
+/* タイトル */
+.page-title {
+    text-align: center;
+    font-size: 36px;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 40px;
+}
+
+/* 一覧表 */
+.todo-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 auto 35px auto;
+    background-color: #fff;
+}
+
+/* 表の見出し・データ */
+.todo-table th,
+.todo-table td {
+    border: 1px solid #999;
+    padding: 14px 12px;
+    text-align: center;
+    font-size: 16px;
+}
+
+/* 見出し行 */
+.todo-table th {
+    background-color: #f0f0f0;
+    font-weight: bold;
+}
+
+/* ボタンエリア */
+.button-area {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+/* 中央揃え用 */
+.button-area.center {
+    justify-content: center;
+    margin-top: 30px;
+}
+
+/* ボタン風リンク共通 */
+.action-button {
+    display: inline-block;
+    padding: 12px 20px;
+    border: 1px solid #6d7f99;
+    background-color: #d9e6f7;
+    color: #222;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+/* ホバー時 */
+.action-button:hover {
+    background-color: #c9daef;
+}
+
+/* addボタンだけ右に寄せたいとき用 */
+.add-button {
+    margin-left: auto;
+}
+
+/* 戻るボタン */
+.back-button {
+    background-color: #eeeeee;
+    border-color: #999;
+}
+
+.back-button:hover {
+    background-color: #e0e0e0;
+}
+
+/* フォーム全体 */
+.todo-form {
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* 1行分のフォーム */
+.form-row {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+	margin-left: 600px;
+}
+
+/* ラベル */
+.form-label {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* 入力欄 */
+.form-input {
+    width: 100%;
+    max-width: 320px;
+    padding: 10px 12px;
+    font-size: 16px;
+    border: 1px solid #999;
+    box-sizing: border-box;
+    background-color: #fff;
+}

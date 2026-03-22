@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>みんなのタスクボード</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+	<link rel="stylesheet" th:href="@{/css/media.css}">
+</head>
+<body>
+
+    <div class="page">
+        <div class="board">
+			
+            <!-- タイトル -->
+            <h1 class="page-title">みんなのタスクボード</h1>
+			
+            <!-- タスク一覧表 -->
+            <table class="todo-table">
+                <thead>
+                <tr>
+                    <th>番号</th>
+                    <th>ユーザー</th>
+                    <th>期限</th>
+                    <th>タスク内容</th>
+                </tr>
+                </thead>
+                <tbody>
+                <!-- Controllerから受け取ったtodoListを1件ずつ表示 -->
+                <tr th:each="todo : ${todoList}">
+                    <td th:text="${todo.id}"></td>
+                    <td th:text="${todo.userName}"></td>
+                    <td th:text="${todo.deadline}"></td>
+                    <td th:text="${todo.content}"></td>
+                </tr>
+                </tbody>
+            </table>
+
+            <!-- ボタンエリア -->
+            <div class="button-area">
+
+                <!-- 今日のタスクのみ表示 -->
+                <a th:href="@{/today}" class="action-button">今日のタスクのみ表示</a>
+
+                <!-- 期限が短い順でソート -->
+                <a th:href="@{/sort}" class="action-button">期限が短い順でソート</a>
+
+                <!-- タスク追加画面へ遷移 -->
+                <a th:href="@{/add}" class="action-button add-button">タスク追加</a>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

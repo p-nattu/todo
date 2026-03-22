@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>タスク追加</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+	<link rel="stylesheet" th:href="@{/css/media.css}">
+</head>
+<body>
+    <div class="page">
+        <div class="board add-board">
+
+            <!-- タイトル -->
+            <h1 class="page-title">新たなタスクを追加</h1>
+
+            <!-- タスク追加フォーム -->
+            <form th:action="@{/add}" th:object="${todo}" method="post" class="todo-form">
+
+				<!-- ユーザー -->
+				<div class="form-row horizontal">
+				    <label class="form-label">ユーザー</label>
+				    <input type="text" th:field="*{userName}" class="form-input">
+				</div>
+
+				<!-- 期限 -->
+				<div class="form-row horizontal">
+				    <label class="form-label">期限</label>
+				    <input type="date" th:field="*{deadline}" class="form-input">
+				</div>
+
+				<!-- タスク内容 -->
+				<div class="form-row horizontal">
+				    <label class="form-label">タスク内容</label>
+				    <input type="text" th:field="*{content}" class="form-input">
+				</div>
+
+				<!-- 作成日 -->
+				<div class="form-row horizontal">
+				    <label class="form-label">作成日</label>
+				    <input type="date" th:field="*{createdAt}" class="form-input">
+				</div>
+
+                <!-- ボタンエリア -->
+                <div class="button-area center">
+                    <button type="submit" class="action-button">タスク追加</button>
+                    <a th:href="@{/}" class="action-button back-button">一覧へ戻る</a>
+                </div>
+            </form>
+
+        </div>
+    </div>
+
+</body>
+</html>

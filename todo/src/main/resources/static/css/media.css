@@ -1,0 +1,40 @@
+@media (max-width: 1024px) {
+
+    /* 外枠を画面幅に合わせる */
+    .board {
+        width: 90%;
+        padding: 30px 20px;
+    }
+
+    /* フォームの位置をリセット */
+    .form-row {
+        margin-left: 0;
+        align-items: center;
+    }
+
+    /* 入力欄を中央寄せ */
+    .form-input {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* ボタンを中央寄せ */
+    .button-area {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .page-title {
+        font-size: 24px;
+    }
+
+    .form-input {
+        max-width: 100%;
+    }
+
+    .action-button {
+        width: 100%;
+    }
+}
